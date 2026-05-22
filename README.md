@@ -1,0 +1,2 @@
+# wagtail-project
+Wagtail Project
